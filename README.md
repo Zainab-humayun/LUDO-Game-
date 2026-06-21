@@ -149,7 +149,4 @@ Through this project, I got hands-on practice with:
 * Using Git and GitHub for version control
 
 
-### Author
 
-Made by **Zainab Humayun**
-GitHub: [Zainab-humayun](https://github.com/Zainab-humayun)
